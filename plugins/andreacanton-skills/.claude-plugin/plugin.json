@@ -49,6 +49,7 @@
     "./skills/productivity/writing-for-agents",
     "./skills/in-progress/chief-of-staff",
     "./skills/in-progress/claude-handoff",
+    "./skills/in-progress/implement-issue",
     "./skills/in-progress/loop-me",
     "./skills/in-progress/setup-ts-deep-modules",
     "./skills/in-progress/software-factory",

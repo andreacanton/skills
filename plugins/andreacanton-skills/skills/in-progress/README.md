@@ -10,3 +10,4 @@ Beta. These skills are public on purpose: try them and tell me what breaks. They
 - **[setup-ts-deep-modules](./setup-ts-deep-modules/SKILL.md)**: Wire dependency-cruiser into a TypeScript repo so each package is a deep module: implementation hidden in subfolders, reachable only through its entry-point files, tests exercising it through those. User-invoked.
 - **[software-factory](./software-factory/SKILL.md)**: Shared language for designing a software factory: the tasks it runs and the services it plugs into. Call it alongside a grilling session. User-invoked.
 - **[chief-of-staff](./chief-of-staff/SKILL.md)**: Pursue a long-running goal in a single session by co-ordinating subagents. User-invoked.
+- **[implement-issue](./implement-issue/SKILL.md)**: Take one issue, simple or epic, to a reviewed pull request that is ready to merge: one plan approval, one implementer subagent per pull request, a final review. User-invoked.
